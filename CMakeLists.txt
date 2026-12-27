@@ -89,4 +89,5 @@ add_subdirectory(examples/image-capture)
 add_subdirectory(examples/depth-sensing)
 add_subdirectory(examples/positional-tracking)
 add_subdirectory(examples/spatial-mapping)
+add_subdirectory(examples/object-detection)
 
