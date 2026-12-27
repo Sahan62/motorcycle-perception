@@ -60,9 +60,31 @@ if(BUILD_TESTING)
 endif()
 
 
-# Camera module
-add_subdirectory(src/camera)
+# ZED SDK dependencies for examples
+find_package(ZED REQUIRED)
+find_package(CUDA ${ZED_CUDA_VERSION} REQUIRED)
 
-# Camera examples
+# Shared build dependencies for ZED examples
+add_library(zed_example_dependencies INTERFACE)
+
+target_include_directories(zed_example_dependencies INTERFACE
+    ${ZED_INCLUDE_DIRS}
+    ${CUDA_INCLUDE_DIRS}
+)
+
+target_link_directories(zed_example_dependencies INTERFACE
+    ${ZED_LIBRARY_DIR}
+    ${CUDA_LIBRARY_DIRS}
+)
+
+target_link_libraries(zed_example_dependencies INTERFACE
+    ${ZED_LIBRARIES}
+    ${CUDA_CUDA_LIBRARY}
+    ${CUDA_CUDART_LIBRARY}
+)
+
+# ZED examples
 add_subdirectory(examples/open-zed)
+add_subdirectory(examples/image-capture)
+
 
