@@ -87,5 +87,5 @@ target_link_libraries(zed_example_dependencies INTERFACE
 add_subdirectory(examples/open-zed)
 add_subdirectory(examples/image-capture)
 add_subdirectory(examples/depth-sensing)
-
+add_subdirectory(examples/positional-tracking)
 
