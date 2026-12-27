@@ -59,3 +59,10 @@ if(BUILD_TESTING)
     )
 endif()
 
+
+# Camera module
+add_subdirectory(src/camera)
+
+# Camera examples
+add_subdirectory(examples/open-zed)
+
