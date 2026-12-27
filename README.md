@@ -17,3 +17,11 @@ Ziel dieses Team-Projekts ist die Untersuchung geeigneter Methoden zur Wahrnehmu
 ## Hardware
 - Nvidia Jetson Orin Nano (8GB)
 - Stereolabs ZED Mini Stereo-Kamera
+
+## Development
+
+For build instructions, testing, formatting, and debugging, see the
+[Development Guide](docs/development.md).
+
+The planned project milestones are documented in the
+[Development Roadmap](ROADMAP.md).
