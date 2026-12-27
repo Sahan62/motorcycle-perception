@@ -1,15 +1,64 @@
+
+# ==========================================
+# Motorcycle Perception - Git Ignore
+# ==========================================
+
+# CMake / C++ build artifacts
+/build/
+/build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+Makefile
+
+# Compiled binaries and libraries
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Debugging
+*.core
+core
+core.*
+*.gcda
+*.gcno
+*.gcov
+
 # Python
 __pycache__/
 *.pyc
 .venv/
+venv/
+.pytest_cache/
 
-# Messdaten und generierte Ergebnisse
-results/
+# Experiment results and recordings
+/results/
+*.svo
+*.svo2
+*.bag
+*.db3
+*.mcap
 
-# ROS 2
-build/
-install/
-log/
+# ROS 2 generated files
+/install/
+/log/
 
-# Entwicklungsumgebung
+# Local IDE configuration
 .vscode/
+.idea/
+
+# Temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
