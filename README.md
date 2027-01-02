@@ -6,13 +6,9 @@ Entwicklung/Evaluierung kamerabasierter Umgebungswahrnehmung, Lokalisierung und 
 
 Ziel dieses Team-Projekts ist die Untersuchung geeigneter Methoden zur Wahrnehmung der Umgebung und zur autonomen Navigation mithilfe einer Stereo-Kamera.
 
-## Mögliche Projektziele
+## Projektziel
 
-- Cone Detection: Erkennung und räumliche Lokalisierung von Streckenbegrenzungen anhand von Cones
-- Mapping: Erstellung einer Karte der Umgebung, fortlaufende Aktualisierung
-- Localization: Bestimmen der Fahrzeugposition innerhalb der Karte
-- Pfadplanung
-- SLAM 
+Untersuchung der Machbarkeit einer stereokamerabasierten Umgebungswahrnehmung und Lokalisierung für ein Zweirad mithilfe der ZED Mini. Anhand einer durch Pylonen markierten Versuchsstrecke sollen die Pylonenpositionen erfasst, die Eigenbewegung geschätzt und eine mögliche Fahrtrajektorie bestimmt werden.
 
 ## Hardware
 - Nvidia Jetson Orin Nano (8GB)
